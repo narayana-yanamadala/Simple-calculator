@@ -1,51 +1,96 @@
-Simple Calculator
+# 🧮 Simple Calculator
 
-A modern and responsive Simple Calculator built using HTML, CSS, and JavaScript.
-This project performs basic arithmetic operations with a clean glassmorphism UI design.
+A modern and responsive **Glassmorphism Calculator** built using **HTML, CSS, and JavaScript**.  
+This project performs basic arithmetic operations with a clean UI and interactive design.
 
-🚀 Features
-Addition, Subtraction, Multiplication, Division
-Responsive Calculator UI
-Glassmorphism Design
-Interactive Buttons
-Real-time Display Update
-Simple and Beginner Friendly Project
-🛠️ Technologies Used
-HTML5
-CSS3
-JavaScript
-📂 Project Structure
+---
+
+## 🚀 Features
+
+✅ Addition  
+✅ Subtraction  
+✅ Multiplication  
+✅ Division  
+✅ Responsive Design  
+✅ Glassmorphism UI  
+✅ Interactive Buttons  
+✅ Real-time Display Update  
+✅ Beginner Friendly Project  
+
+---
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+---
+
+## 📂 Project Structure
+
+```bash
 Simple-calculator/
 │
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
-📸 Preview
+```
+
+---
+
+## 📸 Preview
 
 Modern glass-style calculator interface with glowing effects.
 
-▶️ How to Run
-Download or clone the repository
+---
+
+## ▶️ How to Run the Project
+
+### 1️⃣ Clone the Repository
+
+```bash
 git clone https://github.com/narayana-yanamadala/Simple-calculator.git
-Open the project folder
-Run index.html in your browser
-📚 Learning Concepts Used
-DOM Manipulation
-Event Handling
-Functions in JavaScript
-CSS Styling
-Responsive Design
-🔗 GitHub Repository
+```
 
-Simple Calculator Repository
+### 2️⃣ Open the Project Folder
 
-👨‍💻 Author
+```bash
+cd Simple-calculator
+```
 
-Narayana Yanamadala
+### 3️⃣ Run the Application
 
-GitHub:
-Narayana Yanamadala GitHub
-⭐ Support
+Open `index.html` in your browser.
+
+---
+
+## 📚 Concepts Used
+
+- DOM Manipulation
+- Event Handling
+- JavaScript Functions
+- CSS Flexbox & Grid
+- Responsive Web Design
+
+---
+
+## 🔗 GitHub Repository
+
+[Simple Calculator Repository](https://github.com/narayana-yanamadala/Simple-calculator)
+
+---
+
+## 👨‍💻 Author
+
+### Narayana Yanamadala
+
+- GitHub:  
+  https://github.com/narayana-yanamadala
+
+---
+
+## ⭐ Support
 
 If you like this project, give it a ⭐ on GitHub.
